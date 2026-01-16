@@ -68,8 +68,11 @@ return {
       },
       window = {
         mappings = {
-          ["l"] = "open",
           ["h"] = "close_node",
+          ["n"] = "noop",
+          ["e"] = "noop",
+          ["i"] = "open",
+          ["l"] = "show_file_details",
           ["<space>"] = "none",
           ["Y"] = {
             function(state)
